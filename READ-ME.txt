@@ -2,16 +2,10 @@
 
 Este proyecto permite registrar, consultar, editar y eliminar clientes utilizando PHP, MySQL y Bootstrap.
 
-## 🚀 Requisitos
+ Requisitos
 - XAMPP o similar (PHP 8+, MySQL)
 - Navegador web moderno
 - phpMyAdmin
-
-## ⚙️ Instalación
-1. Clona este repositorio:
-   ```bash
-   git clone 
-
 
 
 --------------------------------------------------------------------------------------
