@@ -1,0 +1,30 @@
+# Sistema de Registro de Clientes en PHP y MySQL
+
+Este proyecto permite registrar, consultar, editar y eliminar clientes utilizando PHP, MySQL y Bootstrap.
+
+## 🚀 Requisitos
+- XAMPP o similar (PHP 8+, MySQL)
+- Navegador web moderno
+- phpMyAdmin
+
+## ⚙️ Instalación
+1. Clona este repositorio:
+   ```bash
+   git clone 
+
+
+
+--------------------------------------------------------------------------------------
+plantilla original
+
+  =>  Template Name    : Gymnast - Gym Website Template
+
+  =>  Template Link    : https://htmlcodex.com/gym-website-template
+
+  =>  Template License : https://htmlcodex.com/license (or read the LICENSE.txt file)
+
+  =>  Template Author  : HTML Codex
+
+  =>  Author Website   : https://htmlcodex.com
+
+  =>  About HTML Codex : HTML Codex is one of the top creators and publishers of Free HTML templates, HTML landing pages, HTML email templates and HTML snippets in the world. Read more at ( https://htmlcodex.com/about-us )

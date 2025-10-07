@@ -1,0 +1,56 @@
+# ===============================
+# Gitignore para proyectos PHP
+# Autor: Fernando Martín (ProyectoClientes)
+# ===============================
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuración de IDEs
+.vscode/
+.idea/
+nbproject/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de entorno / configuración local
+.env
+.env.local
+*.bak
+*.backup
+*.old
+
+# Archivos temporales o de caché
+*.log
+*.tmp
+*.cache
+*.swp
+*.bak
+*.orig
+
+# Archivos generados por PHP o frameworks
+/vendor/
+composer.lock
+composer.phar
+
+# Archivos de sistema de XAMPP o PHP local
+xampp/
+php_errors.log
+error_log
+
+# Copias o exportaciones de base de datos fuera de /db
+*.sql
+
+# Carpetas de subida de imágenes o archivos generados por el sistema
+/uploads/
+imagenes/
+fotos/
+temp/
+tmp/
+
+# Archivos de sistema operativo
+ehthumbs.db
+Icon?
+._*
